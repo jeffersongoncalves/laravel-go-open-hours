@@ -1,5 +1,9 @@
 # Laravel Go Open Hours
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-open-hours?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-open-hours/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-open-hours/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-open-hours/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-open-hours?style=flat-square)](LICENSE.md)
+
 Opening hours for a [Laravel for Go](https://go.laravel.com) app: a weekly schedule, holidays and special dates (once or every year) and a timezone, stored as a settings group, with open/closed answers, the next opening or closing time and a status line ("Closed · opens Monday at 09:00").
 
 Go take on [jeffersongoncalves/laravel-open-hours](https://github.com/jeffersongoncalves/laravel-open-hours). Its own schedule engine replaces spatie/opening-hours. The settings rows are the PHP package's (group `open-hours`), read and written with [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a Go app and a PHP app can share them.
